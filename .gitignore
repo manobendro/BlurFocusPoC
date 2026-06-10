@@ -1,0 +1,6 @@
+# Build output
+BlurFocusPoC.app/
+*.app/
+
+# macOS
+.DS_Store
